@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UGC NET JRF - Top Scholars</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a;
+            color: white;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+        .leaderboard-card {
+            background: #1e293b;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            width: 100%;
+            max-width: 450px;
+            overflow: hidden;
+            border: 1px solid #334155;
+        }
+        .header {
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            padding: 20px;
+            text-align: center;
+        }
+        .header h1 { margin: 0; font-size: 24px; text-transform: uppercase; letter-spacing: 2px; }
+        .header p { margin: 5px 0 0; opacity: 0.8; font-size: 14px; }
+        
+        .list { padding: 10px; }
+        .item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin: 10px 0;
+            background: #334155;
+            border-radius: 10px;
+            transition: transform 0.2s;
+        }
+        .item:hover { transform: scale(1.02); background: #475569; }
+        
+        .rank { font-weight: bold; font-size: 20px; width: 40px; color: #94a3b8; }
+        .rank-1 { color: #ffd700; font-size: 24px; }
+        .rank-2 { color: #c0c0c0; }
+        .rank-3 { color: #cd7f32; }
+        
+        .info { flex-grow: 1; margin-left: 10px; }
+        .name { font-weight: 600; font-size: 16px; display: block; }
+        .badge { font-size: 11px; background: #0ea5e9; padding: 2px 8px; border-radius: 10px; text-transform: uppercase; }
+        
+        .points { text-align: right; }
+        .score { font-weight: bold; color: #38bdf8; display: block; }
+        .label { font-size: 10px; color: #94a3b8; }
+    </style>
+</head>
+<body>
+
+<div class="leaderboard-card">
+    <div class="header">
+        <h1>TOP SCHOLARS</h1>
+        <p>UGC NET JRF Mock Group</p>
+    </div>
+
+    <div class="list">
+        <div class="item">
+            <div class="rank rank-1">🥇</div>
+            <div class="info">
+                <span class="name">Amit Kumar</span>
+                <span class="badge">JRF Expert</span>
+            </div>
+            <div class="points">
+                <span class="score">1,250</span>
+                <span class="label">Points</span>
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="rank rank-2">🥈</div>
+            <div class="info">
+                <span class="name">Priya Sharma</span>
+                <span class="badge">Super Active</span>
+            </div>
+            <div class="points">
+                <span class="score">1,080</span>
+                <span class="label">Points</span>
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="rank rank-3">🥉</div>
+            <div class="info">
+                <span class="name">Rahul Singh</span>
+                <span class="badge">Consistent</span>
+            </div>
+            <div class="points">
+                <span class="score">950</span>
+                <span class="label">Points</span>
+            </div>
+        </div>
+
+        <div class="item">
+            <div class="rank">4</div>
+            <div class="info">
+                <span class="name">Anjali Verma</span>
+                <span class="badge" style="background:#64748b">Learner</span>
+            </div>
+            <div class="points">
+                <span class="score">820</span>
+                <span class="label">Points</span>
+            </div>
+        </div>
+    </div>
+    
+    <p style="text-align: center; font-size: 12px; color: #64748b; padding-bottom: 10px;">
+        Har Sunday ko Rank Update hoti hai!
+    </p>
+</div>
+
+</body>
+</html>
